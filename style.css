@@ -33,7 +33,7 @@ article{font-weight:bold}
 .project-detail h2{margin-top:20px}
 .project-detail h3{color:var(--moss);margin-top:20px}
 .project-detail li{margin:8px 0}
-.certificate-container{display:flex;justify-content:center;gap:25px;flex-wrap:wrap}
+.certificate-container{display:flex;gap:25px;flex-wrap:wrap}
 .certificate-card{width:300px;border-top-color:var(--line);border-bottom:6px solid var(--gold)}
 .certificate-icon{font-size:45px}
 .certificate-card h3{color:var(--pine);margin:8px 0 12px}
